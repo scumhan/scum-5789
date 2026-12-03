@@ -47,6 +47,26 @@ backdrop-filter:blur(8px)}
 .nav-links a{font-size:14px;color:var(--dim);padding:7px 11px;border-radius:3px;white-space:nowrap}
 .nav-links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .nav-links a.on{color:var(--gold);background:rgba(217,166,60,.1)}
+.gbrand{display:flex;align-items:center;gap:10px;color:var(--text);flex:none;text-decoration:none;margin-right:6px}
+.gbrand:hover{color:var(--text)}
+.gbrand .mk{width:28px;height:28px;border-radius:8px;color:#1a1508;background:linear-gradient(150deg,#e8bd63,#a87c22);font-weight:900;font-size:15px;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(217,166,60,.35)}
+.gbrand .bt{display:flex;flex-direction:column;line-height:1.15}
+.gbrand .bt b{font-size:13.5px;letter-spacing:.02em}
+.gbrand .bt i{font-style:normal;font-size:10px;color:var(--dim);letter-spacing:.08em}
+.gsite{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.gsite::-webkit-scrollbar{display:none}
+.gsite a{font-size:13px;color:var(--dim);padding:6px 10px;border-radius:3px;white-space:nowrap;border:1px solid transparent;text-decoration:none}
+.gsite a:hover{color:var(--text);background:rgba(255,255,255,.05);text-decoration:none}
+.gsite a.on{color:var(--gold);background:rgba(217,166,60,.1);border-color:rgba(217,166,60,.25)}
+.gsite a.on::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1.5px}
+.gsep{width:1px;height:18px;background:var(--line);flex:none}
+.foot-sites{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 18px}
+@media (max-width:980px){
+.nav-in{gap:6px;padding:10px 0 0}
+.gbrand{margin-right:0}
+.gsite{order:4;width:100%;padding-bottom:9px;margin:0 -4px}
+.gsep{display:none}
+}
 /* hero */
 .hero{padding:64px 0 40px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:2px;color:var(--gold);
@@ -189,17 +209,24 @@ th{background:#eee;color:#111}
 </head>
 <body>
 <nav class="nav"><div class="wrap nav-in">
-<a class="logo" href="https://scumhan.github.io/scum-5789/index.html" target="_blank" rel="noopener noreferrer">【韩老魔】<b>5789★</b><span>SCUM SERVER</span></a>
+<a class="gbrand" href="https://scumhan.github.io/" target="_self"><span class="mk">魔</span><span class="bt"><b>韩老魔</b><i>5789 服务器</i></span></a>
+<div class="gsite">
+<a href="https://scumhan.github.io/" target="_self">主页</a>
+<a href="https://scumhan.github.io/scum-minimap/" target="_self">小地图</a>
+<a href="https://scumhan.github.io/scum-minimap/mods/" target="_self">MOD 专区</a>
+<a href="https://scumhan.github.io/scum-5789/" target="_self" class="on">5789 服务器</a>
+</div>
+<span class="gsep"></span>
 <div class="nav-links">
-<a href="https://scumhan.github.io/scum-5789/index.html" target="_blank" rel="noopener noreferrer">首页</a>
-<a href="https://scumhan.github.io/scum-5789/servers.html" target="_blank" rel="noopener noreferrer">五个分服</a>
-<a href="https://scumhan.github.io/scum-5789/join.html" class="on" target="_blank" rel="noopener noreferrer">怎么进服</a>
-<a href="https://scumhan.github.io/scum-5789/faq.html" target="_blank" rel="noopener noreferrer">常见问题</a>
-<a href="https://scumhan.github.io/scum-5789/changelog.html" target="_blank" rel="noopener noreferrer">公告</a>
+<a href="https://scumhan.github.io/scum-5789/index.html">首页</a>
+<a href="https://scumhan.github.io/scum-5789/servers.html">五个分服</a>
+<a href="https://scumhan.github.io/scum-5789/join.html" class="on">怎么进服</a>
+<a href="https://scumhan.github.io/scum-5789/faq.html">常见问题</a>
+<a href="https://scumhan.github.io/scum-5789/changelog.html">公告</a>
 </div></div></nav>
 
 <header class="detail-head"><div class="wrap">
-<p class="crumb"><a href="https://scumhan.github.io/scum-5789/index.html" target="_blank" rel="noopener noreferrer">首页</a> / 怎么进服</p>
+<p class="crumb"><a href="https://scumhan.github.io/scum-5789/index.html">首页</a> / 怎么进服</p>
 <h1>怎么进 5789 SCUM 服务器</h1>
 <p class="lead">进入【韩老魔】5789★ 需要正版 SCUM 和最新客户端。有两种方式：在服务器浏览器搜索「5789」，或者用 Direct Connect 直接输入 IP:端口。下面是完整步骤和五个分服的地址。</p>
 </div></header>
@@ -235,24 +262,24 @@ th{background:#eee;color:#111}
 <li><strong>提示版本不一致：</strong>Steam 里验证游戏文件完整性并更新到最新版本。</li>
 <li><strong>进服后卡顿：</strong>记录时间和所在分服发到对应 QQ 群，管理会结合日志排查。</li>
 </ul>
-<div class="actions" style="margin-top:22px"><a class="btn btn-gold" href="https://scumhan.github.io/scum-5789/faq.html" target="_blank" rel="noopener noreferrer">更多问题 →</a></div>
+<div class="actions" style="margin-top:22px"><a class="btn btn-gold" href="https://scumhan.github.io/scum-5789/faq.html">更多问题 →</a></div>
 </div></section>
 <footer><div class="wrap">
 <div class="foot-grid">
 <div><h4>【韩老魔】5789★</h4>
 <p style="margin:0;line-height:1.8">SCUM 中文服务器，5 个分服覆盖萌新到硬核。<br>中国 · 需正版 · 反外挂 · 跟随官方删档</p></div>
 <div><h4>分服入口</h4><ul>
-<li><a href="https://scumhan.github.io/scum-5789/server-1.html" target="_blank" rel="noopener noreferrer">1 服 · 萌新推荐</a></li>
-<li><a href="https://scumhan.github.io/scum-5789/server-2.html" target="_blank" rel="noopener noreferrer">2 服 · 抄家爽服</a></li>
-<li><a href="https://scumhan.github.io/scum-5789/server-3.html" target="_blank" rel="noopener noreferrer">3 服 · 休闲养老</a></li>
-<li><a href="https://scumhan.github.io/scum-5789/server-4.html" target="_blank" rel="noopener noreferrer">4 服 · 硬核仿官</a></li>
-<li><a href="https://scumhan.github.io/scum-5789/server-5.html" target="_blank" rel="noopener noreferrer">5 服 · 极限生存</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/server-1.html">1 服 · 萌新推荐</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/server-2.html">2 服 · 抄家爽服</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/server-3.html">3 服 · 休闲养老</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/server-4.html">4 服 · 硬核仿官</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/server-5.html">5 服 · 极限生存</a></li>
 </ul></div>
 <div><h4>快速了解</h4><ul>
-<li><a href="https://scumhan.github.io/scum-5789/servers.html" target="_blank" rel="noopener noreferrer">五个分服怎么选</a></li>
-<li><a href="https://scumhan.github.io/scum-5789/join.html" target="_blank" rel="noopener noreferrer">怎么进服务器</a></li>
-<li><a href="https://scumhan.github.io/scum-5789/faq.html" target="_blank" rel="noopener noreferrer">常见问题</a></li>
-<li><a href="https://scumhan.github.io/scum-5789/changelog.html" target="_blank" rel="noopener noreferrer">更新公告</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/servers.html">五个分服怎么选</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/join.html">怎么进服务器</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/faq.html">常见问题</a></li>
+<li><a href="https://scumhan.github.io/scum-5789/changelog.html">更新公告</a></li>
 </ul></div>
 <div><h4>官方群</h4><ul>
 <li>1 服 QQ 群 808140002</li>
@@ -261,6 +288,11 @@ th{background:#eee;color:#111}
 <li>4 服 QQ 群 2169045995</li>
 <li>5 服 QQ 群 1092608008</li>
 </ul></div>
+</div>
+<div class="foot-sites">
+<a href="https://scumhan.github.io/" target="_self">SCUM 工坊主页</a>
+<a href="https://scumhan.github.io/scum-minimap/" target="_self">小地图工具</a>
+<a href="https://scumhan.github.io/scum-minimap/mods/" target="_self">MOD 专区</a>
 </div>
 <div class="copy-line"><span>© 2026 【韩老魔】5789★ SCUM 服务器 · 本站为玩家社区站点，与 SCUM 官方无关</span>
 <span class="updated">最后更新 2026-11-22</span></div>
