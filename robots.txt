@@ -31,4 +31,4 @@ Allow: /
 User-agent: bingbot
 Allow: /
 
-Sitemap: https://scumhan.github.io/scum-5789/sitemap.xml
+Sitemap: https://yxhfjt75s9.page.coze.site/sitemap.xml
