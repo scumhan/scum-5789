@@ -43,7 +43,7 @@ backdrop-filter:blur(8px)}
 .logo{font-weight:900;letter-spacing:.5px;font-size:19px;color:var(--text);white-space:nowrap}
 .logo b{color:var(--gold)}
 .logo span{font-size:11px;color:var(--dim);font-weight:400;letter-spacing:1px;margin-left:8px}
-.nav-links{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.nav-links{display:flex;gap:2px;margin-left:0;flex-wrap:wrap}
 .nav-links a{font-size:14px;color:var(--dim);padding:7px 11px;border-radius:3px;white-space:nowrap}
 .nav-links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .nav-links a.on{color:var(--gold);background:rgba(217,166,60,.1)}
@@ -59,13 +59,14 @@ backdrop-filter:blur(8px)}
 .gsite a:hover{color:var(--text);background:rgba(255,255,255,.05);text-decoration:none}
 .gsite a.on{color:var(--gold);background:rgba(217,166,60,.1);border-color:rgba(217,166,60,.25)}
 .gsite a.on::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1.5px}
-.gsep{width:1px;height:18px;background:var(--line);flex:none}
+.gsep{width:1px;height:18px;background:var(--line);flex:none;margin-left:auto}
 .foot-sites{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 18px}
 @media (max-width:980px){
 .nav-in{gap:6px;padding:10px 0 0}
 .gbrand{margin-right:0}
 .gsite{order:4;width:100%;padding-bottom:9px;margin:0 -4px}
 .gsep{display:none}
+.nav-links{margin-left:auto}
 }
 /* hero */
 .hero{padding:64px 0 40px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
