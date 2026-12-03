@@ -60,6 +60,12 @@ backdrop-filter:blur(8px)}
 .gsite a.on{color:var(--gold);background:rgba(217,166,60,.1);border-color:rgba(217,166,60,.25)}
 .gsite a.on::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1.5px}
 .gsep{width:1px;height:18px;background:var(--line);flex:none;margin-left:auto}
+.live-line{margin-top:16px;padding-top:13px;border-top:1px solid var(--line);font-size:13px;color:var(--dim);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.live-line b{color:var(--fg);font-weight:700;font-family:var(--mono)}
+.live-line .sep{opacity:.45;margin:0 4px}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#4a4a3a;display:inline-block;flex:none;margin-right:2px}
+.live-dot.on{background:var(--gold);box-shadow:0 0 0 3px rgba(217,166,60,.16);animation:livePulse 2.2s ease-in-out infinite}
+@keyframes livePulse{0%,100%{opacity:1}50%{opacity:.45}}
 .foot-sites{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 18px}
 @media (max-width:980px){
 .nav-in{gap:6px;padding:10px 0 0}
@@ -311,6 +317,7 @@ th{background:#eee;color:#111}
 <a href="https://scumhan.github.io/scum-minimap/" target="_self">小地图工具</a>
 <a href="https://scumhan.github.io/scum-minimap/mods/" target="_self">MOD 专区</a>
 </div>
+<div class="live-line"><i class="live-dot" id="liveDot"></i>小地图在线 <b data-live="now">—</b> 人<span class="sep">·</span>今日峰值 <b data-live="peak">—</b><span class="sep">·</span>累计 <b data-live="devices">—</b> 台设备</div>
 <div class="copy-line"><span>© 2026 【韩老魔】5789★ SCUM 服务器 · 本站为玩家社区站点，与 SCUM 官方无关</span>
 <span class="updated">最后更新 2026-11-22</span></div>
 </div></footer>
@@ -324,5 +331,6 @@ document.querySelectorAll('[data-copy]').forEach(function(b){{
   }});
 }});
 </script>
+<script src="https://scumhan.github.io/assets/presence.js?v=1" defer></script>
 </body>
 </html>
