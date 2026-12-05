@@ -13,16 +13,16 @@
 
 ## 页面
 
-- [首页](https://yxhfjt75s9.page.coze.site/index.html): 五个分服总览、参数对比表、三步进服、常见问题摘要
-- [五个分服怎么选](https://yxhfjt75s9.page.coze.site/servers.html): 按玩家类型选服建议与完整参数表
-- [1 服 · 萌新推荐](https://yxhfjt75s9.page.coze.site/server-1.html): PVP+PVE，基础物资 100%，禁随意抄家，直连 202.189.7.151:6002
-- [2 服 · 抄家爽服](https://yxhfjt75s9.page.coze.site/server-2.html): 纯 PVP，机场物资 1000%，凌晨 2-10 点炸家保护，直连 202.189.7.151:6202
-- [3 服 · 休闲养老](https://yxhfjt75s9.page.coze.site/server-3.html): 纯 PVE，摸金岛模组，全天炸家保护，直连 202.189.7.151:6402
-- [4 服 · 硬核仿官](https://yxhfjt75s9.page.coze.site/server-4.html): 纯 PVP，0.2 倍物资，无商城无权限，日志公开，直连 202.189.7.151:6602
-- [5 服 · 极限生存](https://yxhfjt75s9.page.coze.site/server-5.html): 纯 PVE，0.01 倍物资，无模组无商城，直连 202.189.7.151:8002
-- [怎么进服](https://yxhfjt75s9.page.coze.site/join.html): 搜索服务器与 Direct Connect 直连步骤、五个分服地址
-- [常见问题](https://yxhfjt75s9.page.coze.site/faq.html): 正版、延迟、删档、外挂、商城、炸家保护、礼包、连接失败等 20 个问题
-- [公告](https://yxhfjt75s9.page.coze.site/changelog.html): 运营状态与更新记录
+- [首页](https://scumhan.github.io/scum-5789/index.html): 五个分服总览、参数对比表、三步进服、常见问题摘要
+- [五个分服怎么选](https://scumhan.github.io/scum-5789/servers.html): 按玩家类型选服建议与完整参数表
+- [1 服 · 萌新推荐](https://scumhan.github.io/scum-5789/server-1.html): PVP+PVE，基础物资 100%，禁随意抄家，直连 202.189.7.151:6002
+- [2 服 · 抄家爽服](https://scumhan.github.io/scum-5789/server-2.html): 纯 PVP，机场物资 1000%，凌晨 2-10 点炸家保护，直连 202.189.7.151:6202
+- [3 服 · 休闲养老](https://scumhan.github.io/scum-5789/server-3.html): 纯 PVE，摸金岛模组，全天炸家保护，直连 202.189.7.151:6402
+- [4 服 · 硬核仿官](https://scumhan.github.io/scum-5789/server-4.html): 纯 PVP，0.2 倍物资，无商城无权限，日志公开，直连 202.189.7.151:6602
+- [5 服 · 极限生存](https://scumhan.github.io/scum-5789/server-5.html): 纯 PVE，0.01 倍物资，无模组无商城，直连 202.189.7.151:8002
+- [怎么进服](https://scumhan.github.io/scum-5789/join.html): 搜索服务器与 Direct Connect 直连步骤、五个分服地址
+- [常见问题](https://scumhan.github.io/scum-5789/faq.html): 正版、延迟、删档、外挂、商城、炸家保护、礼包、连接失败等 20 个问题
+- [公告](https://scumhan.github.io/scum-5789/changelog.html): 运营状态与更新记录
 
 ## 引用说明
 

@@ -3,7 +3,7 @@
 SCUM（人渣）中文社区服务器，5 个分服共用一台中国服务器，需正版 SCUM，配备反外挂，跟随官方删档，已稳定运营一年以上。
 
 - 官网（GitHub Pages）：https://scumhan.github.io/scum-5789/
-- 主站（国内访问更快）：https://yxhfjt75s9.page.coze.site/
+- 主站（国内访问更快）：https://scumhan.github.io/scum-5789/
 
 ## 五个分服
 
