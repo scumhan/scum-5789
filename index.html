@@ -283,6 +283,7 @@ html{overflow-x:hidden}
 <div class="stat"><b>5</b><span>个分服，玩法互不重复</span></div>
 <div class="stat"><b>128</b><span>每个分服人数上限</span></div>
 <div class="stat"><b>2 年+</b><span>持续运营，跟随官方删档</span></div>
+<div class="stat"><b data-live-total>—</b><span>当前实时在线（5 服合计）</span></div>
 <div class="stat"><b>反外挂</b><span>日志公开，先 ban 后查</span></div>
 </div>
 </div></header>
@@ -293,7 +294,7 @@ html{overflow-x:hidden}
 <div class="cards">
 <article class="card">
 <div class="card-top"><span class="num">01</span><span class="tag">萌新推荐</span></div>
-<h3>5789★1服</h3>
+<h3>5789★1服 <span class="lv-b" data-live-players="1">—</span></h3>
 <p>PVP+PVE 混合，基础物资 100%，禁随意抄家、禁高达地雷炸家，最适合刚入坑的新玩家。</p>
 <dl class="mini">
 <div><dt>模式</dt><dd>PVP+PVE</dd></div>
@@ -306,7 +307,7 @@ html{overflow-x:hidden}
 </article>
 <article class="card">
 <div class="card-top"><span class="num">02</span><span class="tag">抄家爽服</span></div>
-<h3>5789★2服</h3>
+<h3>5789★2服 <span class="lv-b" data-live-players="2">—</span></h3>
 <p>纯 PVP 抄家服，基础物资 100%、机场物资 1000%，凌晨 2–10 点炸家保护，适合喜欢打架的玩家。</p>
 <dl class="mini">
 <div><dt>模式</dt><dd>纯 PVP</dd></div>
@@ -319,7 +320,7 @@ html{overflow-x:hidden}
 </article>
 <article class="card">
 <div class="card-top"><span class="num">03</span><span class="tag">休闲养老</span></div>
-<h3>5789★3服</h3>
+<h3>5789★3服 <span class="lv-b" data-live-players="3">—</span></h3>
 <p>纯 PVE 养老服，全天炸家保护，丧尸 3 倍，加载摸金岛模组，专注建造、探索和搜刮。</p>
 <dl class="mini">
 <div><dt>模式</dt><dd>纯 PVE</dd></div>
@@ -332,7 +333,7 @@ html{overflow-x:hidden}
 </article>
 <article class="card">
 <div class="card-top"><span class="num">04</span><span class="tag">硬核仿官</span></div>
-<h3>5789★4服</h3>
+<h3>5789★4服 <span class="lv-b" data-live-players="4">—</span></h3>
 <p>纯 PVP 仿官硬核服，0.2 倍物资，无商城、无权限、只查挂、日志公开，凌晨 2–12 点炸家保护。</p>
 <dl class="mini">
 <div><dt>模式</dt><dd>纯 PVP（仿官）</dd></div>
@@ -345,7 +346,7 @@ html{overflow-x:hidden}
 </article>
 <article class="card">
 <div class="card-top"><span class="num">05</span><span class="tag">极限生存</span></div>
-<h3>5789★5服</h3>
+<h3>5789★5服 <span class="lv-b" data-live-players="5">—</span></h3>
 <p>纯 PVE 极限生存服，0.01 倍物资，无模组、无商城，把 SCUM 当成硬核生存模拟器来玩。</p>
 <dl class="mini">
 <div><dt>模式</dt><dd>纯 PVE（仿官）</dd></div>
@@ -511,5 +512,6 @@ document.querySelectorAll('[data-copy]').forEach(function(b){{
   }catch(e){}
 })();
 </script>
+<script src="live.js"></script>
 </body>
 </html>
