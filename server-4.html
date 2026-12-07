@@ -244,6 +244,11 @@ html{overflow-x:hidden}
   .fx .gnav{transition:box-shadow .3s,background .3s}
   .fx .gnav.scrolled{box-shadow:0 12px 34px rgba(0,0,0,.5)}
 }
+.lv-live{display:inline-flex;align-items:center;gap:7px;margin-top:14px;padding:6px 14px;border-radius:999px;background:rgba(254,159,2,.1);border:1px solid rgba(254,159,2,.32);color:var(--gold);font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.lv-live i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(254,159,2,.16);animation:lvPulse 2.2s ease-in-out infinite}
+.lv-live b{font-weight:800}
+.lv-live b.off{color:var(--dim)}
+@keyframes lvPulse{0%,100%{opacity:1}50%{opacity:.35}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "【韩老魔】5789★", "alternateName": ["5789服务器", "5789 SCUM服务器", "韩老魔5789", "5789私服"], "url": "https://scumhan.github.io/scum-5789/", "areaServed": "CN", "description": "【韩老魔】5789★ 是 SCUM（人渣）中文服务器，共 5 个分服，覆盖 PVP+PVE 萌新服、纯 PVP 抄家服、纯 PVE 养老服、硬核仿官服与极限生存服。"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "GameServer", "name": "【韩老魔】5789★4服★PVP★0.2倍物资★无规则★仿官★日志公开★无权限★无商城★只查挂★原版生存体验", "serverStatus": "https://schema.org/Online", "url": "https://scumhan.github.io/scum-5789/server-4.html", "description": "5789 四服是纯 PVP 硬核仿官服，基础物资 20%（0.2 倍），丧尸 1 倍，原版地图、无模组，128 人上限，跟随官方删档。服务器无商城、无权限、只查外挂、日志公开，每天凌晨 2 点到中午 12 点开启炸家保护，整体接近官服生存强度。", "provider": {"@type": "Organization", "name": "【韩老魔】5789★"}, "game": {"@type": "VideoGame", "name": "SCUM"}}</script>
@@ -271,6 +276,7 @@ html{overflow-x:hidden}
 <p class="crumb"><a href="https://scumhan.github.io/scum-5789/index.html">首页</a> / <a href="https://scumhan.github.io/scum-5789/servers.html">五个分服</a> / 5789★4服</p>
 <h1>5789★4服 · 硬核仿官</h1>
 <p class="lead">5789 四服是纯 PVP 硬核仿官服，基础物资 20%（0.2 倍），丧尸 1 倍，原版地图、无模组，128 人上限，跟随官方删档。服务器无商城、无权限、只查外挂、日志公开，每天凌晨 2 点到中午 12 点开启炸家保护，整体接近官服生存强度。</p>
+<div class="lv-live"><i></i>当前在线 <b data-live-players="4">—</b></div>
 <div class="actions" style="margin-top:20px">
 <a class="btn btn-gold" href="#join">怎么进这个服</a>
 <a class="btn" href="https://scumhan.github.io/scum-5789/servers.html">对比其他分服</a>
@@ -367,6 +373,7 @@ document.querySelectorAll('[data-copy]').forEach(function(b){{
 }});
 </script>
 <script src="https://scumhan.github.io/assets/presence.js?v=2" defer></script>
+<script src="live.js?v=7" defer></script>
 
 <script>
 /* fx-motion */
