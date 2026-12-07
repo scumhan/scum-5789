@@ -23,6 +23,9 @@ jobs:
           fetch-depth: 0
 
       # 只发布站点文件，README 和 .github 不进站点
+      - name: 校验分服页与 servers.json 一致
+        run: python3 tools/build_servers.py --check
+
       - name: 准备站点文件
         run: |
           mkdir -p _site
