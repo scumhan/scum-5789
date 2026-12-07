@@ -19,14 +19,19 @@ jobs:
       url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       # 只发布站点文件，README 和 .github 不进站点
       - name: 准备站点文件
         run: |
           mkdir -p _site
           rsync -a \
-            --exclude .git --exclude .github --exclude _site --exclude README.md \
+            --exclude .git --exclude .github --exclude _site --exclude README.md --exclude tools \
             ./ _site/
+
+      - name: 生成 sitemap（lastmod 取文件最后提交日）
+        run: python3 tools/gen_sitemap.py
 
       - uses: actions/configure-pages@v5
 
