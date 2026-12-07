@@ -13,14 +13,47 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+
+      # 只发布站点文件，README 和 .github 不进站点
+      - name: 准备站点文件
+        run: |
+          mkdir -p _site
+          rsync -a \
+            --exclude .git --exclude .github --exclude _site --exclude README.md \
+            ./ _site/
+
       - uses: actions/configure-pages@v5
+
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: .
-      - id: deployment
+          path: _site
+
+      - name: 部署 Pages
+        id: deploy1
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      - name: 等 20 秒
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 20
+
+      - name: 重试部署
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: 失败通知
+        if: failure()
+        run: |
+          curl -s -m 10 \
+            -H "Title: Pages deploy failed: scum-5789" \
+            -H "Tags: rotating_light" \
+            -H "Priority: high" \
+            -d "部署失败 ${{ github.sha }} https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            https://ntfy.sh/scum5789live7k2p || true
